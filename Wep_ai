@@ -1,0 +1,17 @@
+import requests
+
+# Aapka Firebase URL
+DB_URL = "https://alpha-8f7f5-default-rtdb.firebaseio.com/tools.json"
+
+def add_ai():
+    new_tool = {
+        "name": "Gemini 3 Flash",
+        "cat": "Chat",
+        "desc": "Google's latest ultra-fast AI model.",
+        "url": "https://gemini.google.com"
+    }
+    requests.post(DB_URL, json=new_tool)
+    print("Done!")
+
+if __name__ == "__main__":
+    add_ai()
